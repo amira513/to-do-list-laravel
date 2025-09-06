@@ -1,0 +1,18 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "frontend": "npx http-server ./ -p 3000",
+    "backend": "cd ../to-do-list-laravel && php artisan serve --host=127.0.0.1 --port=8001",
+    "start": "concurrently --names \"FRONTEND,BACKEND\" \"npm run frontend\" \"npm run backend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
